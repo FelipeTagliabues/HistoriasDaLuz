@@ -1,0 +1,39 @@
+/* Reset simples */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./fonts/Cormorant_Garamond/static/CormorantGaramond-Bold.ttf")
+    format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./fonts/Montserrat/static/Montserrat-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background-color: #faf9f6;
+  color: #4a4a4a;
+}
+
+a {
+  text-decoration: none;
+  padding: 0 5px 0 5px;
+  color: #4a4a4a;
+}
+
+span {
+  color: #d4af37;
+}

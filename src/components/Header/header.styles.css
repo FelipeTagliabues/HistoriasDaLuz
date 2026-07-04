@@ -1,0 +1,115 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: "Montserrat";
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 56px;
+  flex-wrap: wrap;
+}
+
+.img_logo {
+  height: 52px;
+  width: auto;
+}
+
+/* Botão hambúrguer - só aparece no mobile */
+.botao_menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.botao_menu span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: #4A4A4A;
+  border-radius: 2px;
+}
+
+.nave_cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 22px;
+}
+
+.compartilhar {
+  font-size: 17px;
+  color: #FAF9F6;
+  background-color: #D4AF37;
+  min-width: 165px;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+  border-radius: 36px;
+  white-space: nowrap;
+}
+
+.compartilhar_mobile {
+  display: none;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 900px) {
+  .header {
+    padding: 20px 32px;
+  }
+
+  .nave_cabecalho {
+    gap: 20px;
+    font-size: 19px;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 640px) {
+  .header {
+    padding: 16px 20px;
+    position: relative;
+  }
+
+  .img_logo {
+    height: 42px;
+  }
+
+  .botao_menu {
+    display: flex;
+  }
+
+  .compartilhar_desktop {
+    display: none;
+  }
+
+  .nave_cabecalho {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #FAF9F6;
+    padding: 24px 0;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+    z-index: 10;
+  }
+
+  .nave_cabecalho.aberto {
+    display: flex;
+  }
+
+  .compartilhar_mobile {
+    display: inline-block;
+  }
+}

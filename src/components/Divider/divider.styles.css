@@ -1,0 +1,11 @@
+.linha {
+  display: block;
+  height: 1px;
+  background-color: #d8d5d5;
+  width: 100%;
+  margin: 18px 0;
+}
+
+.linha_inferior {
+  margin: 65px 0;
+}
